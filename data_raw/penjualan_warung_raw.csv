@@ -1,0 +1,507 @@
+id_transaksi;tgl_transaksi;nama_pekerja;is_mandor;asal_proyek;nama_mandor;nama_menu;kategori;is_bawa_proyek;qty;harga_satuan;subtotal;jenis_transaksi;status
+TRX-0001;11/03/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;4;3000;12000;harian;Tunai
+TRX-0002;04/09/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Kopi Hitam;Minuman;0;1;4000;4000;harian;tunai
+TRX-0003;17/07/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;3;3000;9000;catering;QRIS
+TRX-0004;12/04/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;2;6000;12000;harian;kasbon
+TRX-0005;18/08/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Kopi Hitam;Minuman;0;2;4000;8000;harian;tunai
+TRX-0006;20/07/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Kopi Hitam;Minuman;0;1;4000;4000;harian;KASBON
+TRX-0007;24/05/2026;Nana;0;Proyek;Mandor Budi;Ayam Goreng;Makanan;1;4;12000;48000;catering;LUNAS
+TRX-0008;04/05/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;4;5000;20000;catering;LUNAS
+TRX-0009;21/02/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;1;5000;5000;catering;Lunas
+TRX-0010;01/08/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;3;12000;36000;catering;lunas
+TRX-0011;12/02/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Telur Balado;Makanan;1;2;6000;12000;catering;tunai
+TRX-0012;15/09/2026;Siti;0;Proyek;Mandor Asep;Es Teh;Minuman;0;4;3000;12000;harian;KASBON
+TRX-0013;18/07/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Sayur Asem;Makanan;0;4;5000;20000;catering;KASBON
+TRX-0014;13/08/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Kopi Hitam;Minuman;0;5;4000;20000;catering;Lunas
+TRX-0015;26/01/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Sayur Asem;Makanan;0;5;5000;25000;catering;LUNAS
+TRX-0016;15/01/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;2;3000;6000;catering;tunai
+TRX-0017;14/05/2026;Rini;0;;Mandor Ujang;Es Teh;Minuman;0;5;3000;15000;harian;tunai
+TRX-0018;21/01/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;3;12000;36000;harian;Tunai
+TRX-0019;09/04/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;4;5000;20000;catering;Kasbon
+TRX-0020;13/09/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;1;12000;12000;harian;LUNAS
+TRX-0021;12/08/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;4;5000;20000;catering;Tunai
+TRX-0022;03/07/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;3;3000;9000;harian;LUNAS
+TRX-0023;18/04/2026;Rini;0;;Mandor Ujang;Sayur Asem;Makanan;0;1;5000;5000;catering;QRIS
+TRX-0024;07/03/2026;Nana;0;Proyek;Mandor Budi;Sayur Asem;Makanan;0;1;5000;5000;harian;kasbon
+TRX-0025;22/09/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;4;5000;20000;catering;tunai
+TRX-0026;21/07/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Sayur Asem;Makanan;0;4;5000;20000;catering;LUNAS
+TRX-0027;10/01/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;5;12000;60000;catering;KASBON
+TRX-0028;13/02/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;4;3000;12000;catering;kasbon
+TRX-0029;26/04/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Telur Balado;Makanan;1;5;6000;30000;harian;LUNAS
+TRX-0030;22/07/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Telur Balado;Makanan;1;4;6000;24000;harian;Tunai
+TRX-0031;19/10/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;5;5000;25000;harian;tunai
+TRX-0032;28/05/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Sayur Asem;Makanan;0;4;5000;20000;catering;Lunas
+TRX-0033;27/04/2026;Ipul;0;Proyek Jalan Tol;;Ayam Goreng;Makanan;1;2;12000;24000;catering;Kasbon
+TRX-0034;08/08/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;1;5000;5000;catering;KASBON
+TRX-0035;24/10/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;3;12000;36000;harian;QRIS
+TRX-0036;04/05/2026;Bambang;0;Proyek Perumahan Asri;;Kopi Hitam;Minuman;0;5;4000;20000;catering;Kasbon
+TRX-0037;15/07/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Telur Balado;Makanan;1;4;6000;24000;catering;QRIS
+TRX-0038;06/02/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;5;12000;60000;catering;kasbon
+TRX-0039;18/07/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;3;6000;18000;harian;lunas
+TRX-0040;09/06/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;3;3000;9000;catering;qris
+TRX-0041;24/03/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Sayur Asem;Makanan;0;3;5000;15000;harian;QRIS
+TRX-0042;25/04/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;2;3000;6000;harian;qris
+TRX-0043;20/04/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Sayur Asem;Makanan;0;2;5000;10000;harian;tunai
+TRX-0044;14/09/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Sayur Asem;Makanan;0;4;5000;20000;harian;Lunas
+TRX-0045;24/08/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;5;5000;25000;harian;qris
+TRX-0046;08/01/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;2;3000;6000;harian;KASBON
+TRX-0047;27/06/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Sayur Asem;Makanan;0;3;5000;15000;catering;LUNAS
+TRX-0048;18/08/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Kopi Hitam;Minuman;0;2;4000;8000;harian;KASBON
+TRX-0049;24/07/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;1;3000;3000;harian;Lunas
+TRX-0050;11/05/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;1;3000;3000;harian;LUNAS
+TRX-0051;24/06/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;4;5000;20000;catering;Kasbon
+TRX-0052;31/05/2026;Kiki;0;Proyek Ruko Sentosa;;Nasi Putih;Makanan;1;1;5000;5000;catering;kasbon
+TRX-0053;13/03/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Nasi Putih;Makanan;1;1;5000;5000;harian;Kasbon
+TRX-0054;27/04/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Sayur Asem;Makanan;0;1;5000;5000;harian;QRIS
+TRX-0055;04/07/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;5;12000;60000;harian;lunas
+TRX-0056;13/02/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Telur Balado;Makanan;1;2;6000;12000;catering;tunai
+TRX-0057;18/02/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;5;3000;15000;harian;Tunai
+TRX-0058;14/10/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;2;12000;24000;harian;tunai
+TRX-0059;11/10/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Nasi Putih;Makanan;1;2;5000;10000;harian;Tunai
+TRX-0060;19/05/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Telur Balado;Makanan;1;1;6000;6000;catering;tunai
+TRX-0061;09/09/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Ayam Goreng;Makanan;1;4;12000;48000;catering;Lunas
+TRX-0062;06/01/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Kopi Hitam;Minuman;0;2;4000;8000;catering;Kasbon
+TRX-0063;14/08/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;1;5000;5000;catering;kasbon
+TRX-0064;02/06/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;3;5000;15000;catering;lunas
+TRX-0065;20/07/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;2;5000;10000;harian;qris
+TRX-0066;15/02/2026;Ipul;0;Proyek;Mandor Asep;Nasi Putih;Makanan;1;1;5000;5000;catering;tunai
+TRX-0067;08/03/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Kopi Hitam;Minuman;0;1;4000;4000;harian;lunas
+TRX-0068;18/08/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Telur Balado;Makanan;1;4;6000;24000;harian;Tunai
+TRX-0069;31/03/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Nasi Putih;Makanan;1;4;5000;20000;harian;lunas
+TRX-0070;01/07/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;5;3000;15000;catering;Kasbon
+TRX-0071;12/03/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;3;3000;9000;harian;Kasbon
+TRX-0072;15/03/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Sayur Asem;Makanan;0;2;5000;10000;catering;KASBON
+TRX-0073;27/10/2026;Bambang;0;Proyek Perumahan Asri;;Kopi Hitam;Minuman;0;1;4000;4000;harian;Lunas
+TRX-0074;09/08/2026;Kiki;0;Proyek Ruko Sentosa;;Sayur Asem;Makanan;0;5;5000;25000;catering;KASBON
+TRX-0075;24/06/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;1;3000;3000;harian;QRIS
+TRX-0076;04/06/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;4;3000;12000;catering;lunas
+TRX-0077;20/01/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;4;12000;48000;catering;Kasbon
+TRX-0078;06/04/2026;Dodi;0;;Mandor Asep;Ayam Goreng;Makanan;1;5;12000;60000;harian;Lunas
+TRX-0079;19/05/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Kopi Hitam;Minuman;0;5;4000;20000;catering;tunai
+TRX-0080;28/05/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;5;5000;25000;harian;KASBON
+TRX-0081;31/08/2026;Maman;0;Proyek Ruko Sentosa;;Nasi Putih;Makanan;1;5;5000;25000;harian;KASBON
+TRX-0082;11/09/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Sayur Asem;Makanan;0;3;5000;15000;catering;lunas
+TRX-0083;04/01/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;2;5000;10000;harian;KASBON
+TRX-0084;27/05/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;3;12000;36000;harian;kasbon
+TRX-0085;21/05/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;4;12000;48000;harian;QRIS
+TRX-0086;29/01/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;1;6000;6000;catering;kasbon
+TRX-0087;27/06/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Sayur Asem;Makanan;0;5;5000;25000;catering;Kasbon
+TRX-0088;13/05/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Sayur Asem;Makanan;0;1;5000;5000;harian;lunas
+TRX-0089;05/07/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;5;5000;25000;harian;Kasbon
+TRX-0090;15/10/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Sayur Asem;Makanan;0;1;5000;5000;harian;Kasbon
+TRX-0091;13/05/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;2;5000;10000;catering;QRIS
+TRX-0092;05/08/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Sayur Asem;Makanan;0;5;5000;25000;catering;lunas
+TRX-0093;15/03/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;5;3000;15000;harian;QRIS
+TRX-0094;19/07/2026;Dodi;0;Proyek;Mandor Asep;Es Teh;Minuman;0;5;3000;15000;harian;kasbon
+TRX-0095;12/08/2026;Nana;0;Proyek Perumahan Asri;;Kopi Hitam;Minuman;0;5;4000;20000;harian;tunai
+TRX-0096;24/07/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;5;3000;15000;harian;KASBON
+TRX-0097;01/10/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Sayur Asem;Makanan;0;1;5000;5000;harian;KASBON
+TRX-0098;06/07/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;5;3000;15000;catering;lunas
+TRX-0099;15/09/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;1;5000;5000;catering;KASBON
+TRX-0100;16/08/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Sayur Asem;Makanan;0;3;5000;15000;harian;LUNAS
+TRX-0101;05/04/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;3;3000;9000;catering;Kasbon
+TRX-0102;05/01/2026;Dodi;0;Proyek Jalan Tol;;Nasi Putih;Makanan;1;5;5000;25000;harian;Tunai
+TRX-0103;14/06/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;2;6000;12000;catering;tunai
+TRX-0104;16/08/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;1;3000;3000;catering;Kasbon
+TRX-0105;31/07/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Kopi Hitam;Minuman;0;4;4000;16000;catering;tunai
+TRX-0106;26/04/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Kopi Hitam;Minuman;0;5;4000;20000;catering;lunas
+TRX-0107;01/05/2026;Joko;0;Proyek Perumahan Asri;;Ayam Goreng;Makanan;1;2;12000;24000;catering;tunai
+TRX-0108;21/04/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;5;12000;60000;harian;KASBON
+TRX-0109;19/08/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;2;12000;24000;harian;lunas
+TRX-0110;04/06/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Nasi Putih;Makanan;1;5;5000;25000;catering;Kasbon
+TRX-0111;19/02/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Kopi Hitam;Minuman;0;5;4000;20000;harian;LUNAS
+TRX-0112;09/10/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;3;3000;9000;catering;Lunas
+TRX-0113;22/10/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Sayur Asem;Makanan;0;3;5000;15000;harian;qris
+TRX-0114;31/07/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;3;5000;15000;harian;kasbon
+TRX-0115;11/02/2026;Joko;0;Proyek Perumahan Asri;;Sayur Asem;Makanan;0;5;5000;25000;catering;tunai
+TRX-0116;16/02/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;5;12000;60000;catering;lunas
+TRX-0117;05/06/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Ayam Goreng;Makanan;1;1;12000;12000;harian;kasbon
+TRX-0118;13/06/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Nasi Putih;Makanan;1;3;5000;15000;harian;kasbon
+TRX-0119;08/09/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Sayur Asem;Makanan;0;4;5000;20000;catering;lunas
+TRX-0120;01/09/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Sayur Asem;Makanan;0;1;5000;5000;catering;Tunai
+TRX-0121;01/05/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Sayur Asem;Makanan;0;4;5000;20000;harian;tunai
+TRX-0122;27/05/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;1;12000;12000;catering;LUNAS
+TRX-0123;22/08/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;3;3000;9000;catering;KASBON
+TRX-0124;29/10/2026;Agus;0;Proyek Ruko Sentosa;;Nasi Putih;Makanan;1;4;5000;20000;harian;Tunai
+TRX-0125;22/09/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;1;6000;6000;catering;tunai
+TRX-0126;10/03/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Kopi Hitam;Minuman;0;2;4000;8000;catering;qris
+TRX-0127;25/04/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;1;3000;3000;harian;tunai
+TRX-0128;01/06/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;3;3000;9000;catering;QRIS
+TRX-0129;24/08/2026;Ipul;0;Proyek Jalan Tol;;Es Teh;Minuman;0;1;3000;3000;harian;QRIS
+TRX-0130;21/04/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;3;12000;36000;catering;QRIS
+TRX-0131;14/05/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;5;3000;15000;catering;lunas
+TRX-0132;17/06/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;1;12000;12000;catering;LUNAS
+TRX-0133;18/07/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Nasi Putih;Makanan;1;2;5000;10000;catering;KASBON
+TRX-0134;26/03/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Nasi Putih;Makanan;1;3;5000;15000;catering;Kasbon
+TRX-0135;02/05/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;5;3000;15000;catering;LUNAS
+TRX-0136;23/04/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;2;12000;24000;catering;LUNAS
+TRX-0137;11/01/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Telur Balado;Makanan;1;1;6000;6000;catering;tunai
+TRX-0138;30/07/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;3;12000;36000;catering;QRIS
+TRX-0139;11/06/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;5;3000;15000;harian;tunai
+TRX-0140;21/10/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;2;3000;6000;catering;Tunai
+TRX-0141;17/05/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;3;3000;9000;harian;Lunas
+TRX-0142;04/07/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Kopi Hitam;Minuman;0;1;4000;4000;harian;Lunas
+TRX-0143;21/10/2026;Kiki;0;;Mandor Ujang;Sayur Asem;Makanan;0;4;5000;20000;catering;tunai
+TRX-0144;20/05/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Telur Balado;Makanan;1;3;6000;18000;catering;tunai
+TRX-0145;25/08/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;5;3000;15000;catering;tunai
+TRX-0146;18/03/2026;Siti;0;;Mandor Asep;Es Teh;Minuman;0;1;3000;3000;harian;KASBON
+TRX-0147;16/02/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Kopi Hitam;Minuman;0;1;4000;4000;harian;qris
+TRX-0148;01/10/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;1;12000;12000;harian;KASBON
+TRX-0149;30/03/2026;Ipul;0;Proyek;Mandor Asep;Ayam Goreng;Makanan;1;2;12000;24000;catering;Kasbon
+TRX-0150;30/03/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Nasi Putih;Makanan;1;1;5000;5000;harian;QRIS
+TRX-0151;06/09/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;3;12000;36000;harian;QRIS
+TRX-0152;31/01/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;3;12000;36000;catering;qris
+TRX-0153;19/06/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;3;12000;36000;harian;kasbon
+TRX-0154;19/04/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;5;12000;60000;catering;kasbon
+TRX-0155;26/02/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;2;5000;10000;harian;LUNAS
+TRX-0156;17/10/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Sayur Asem;Makanan;0;5;5000;25000;harian;QRIS
+TRX-0157;25/07/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Telur Balado;Makanan;1;1;6000;6000;harian;Lunas
+TRX-0158;13/01/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;5;3000;15000;catering;LUNAS
+TRX-0159;20/01/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Sayur Asem;Makanan;0;4;5000;20000;harian;Kasbon
+TRX-0160;15/10/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;1;5000;5000;catering;LUNAS
+TRX-0161;28/03/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;2;5000;10000;harian;Tunai
+TRX-0162;06/08/2026;Kiki;0;Proyek Ruko Sentosa;;Es Teh;Minuman;0;3;3000;9000;harian;Kasbon
+TRX-0163;03/05/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Nasi Putih;Makanan;1;5;5000;25000;catering;LUNAS
+TRX-0164;04/01/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Kopi Hitam;Minuman;0;1;4000;4000;harian;Kasbon
+TRX-0165;10/02/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;2;12000;24000;harian;tunai
+TRX-0166;17/08/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;5;6000;30000;catering;QRIS
+TRX-0167;27/09/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Telur Balado;Makanan;1;5;6000;30000;harian;Kasbon
+TRX-0168;30/04/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Telur Balado;Makanan;1;2;6000;12000;harian;KASBON
+TRX-0169;09/01/2026;Kiki;0;Proyek Ruko Sentosa;;Kopi Hitam;Minuman;0;5;4000;20000;harian;kasbon
+TRX-0170;14/07/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Telur Balado;Makanan;1;1;6000;6000;harian;qris
+TRX-0171;27/03/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;2;6000;12000;catering;kasbon
+TRX-0172;06/03/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Nasi Putih;Makanan;1;1;5000;5000;harian;QRIS
+TRX-0173;20/09/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;1;3000;3000;catering;tunai
+TRX-0174;10/05/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;5;5000;25000;harian;qris
+TRX-0175;08/07/2026;Siti;0;Proyek Jalan Tol;;Nasi Putih;Makanan;1;2;5000;10000;catering;QRIS
+TRX-0176;07/05/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;2;3000;6000;harian;Tunai
+TRX-0177;10/01/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Kopi Hitam;Minuman;0;2;4000;8000;harian;qris
+TRX-0178;22/06/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;4;3000;12000;harian;QRIS
+TRX-0179;13/08/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;2;12000;24000;catering;qris
+TRX-0180;15/01/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Kopi Hitam;Minuman;0;5;4000;20000;harian;kasbon
+TRX-0181;13/06/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;3;6000;18000;harian;LUNAS
+TRX-0182;06/08/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;2;12000;24000;harian;LUNAS
+TRX-0183;28/10/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;3;6000;18000;catering;Kasbon
+TRX-0184;21/06/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;1;3000;3000;catering;qris
+TRX-0185;29/06/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;1;3000;3000;catering;KASBON
+TRX-0186;13/09/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;1;5000;5000;harian;lunas
+TRX-0187;15/04/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;4;5000;20000;catering;kasbon
+TRX-0188;24/04/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Kopi Hitam;Minuman;0;5;4000;20000;catering;KASBON
+TRX-0189;29/06/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;5;3000;15000;harian;tunai
+TRX-0190;20/06/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;1;12000;12000;catering;KASBON
+TRX-0191;07/02/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;2;12000;24000;harian;LUNAS
+TRX-0192;09/01/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;2;12000;24000;catering;LUNAS
+TRX-0193;25/01/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Kopi Hitam;Minuman;0;5;4000;20000;catering;tunai
+TRX-0194;14/10/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Kopi Hitam;Minuman;0;5;4000;20000;harian;Kasbon
+TRX-0195;26/07/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;2;3000;6000;harian;kasbon
+TRX-0196;21/07/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;3;6000;18000;catering;KASBON
+TRX-0197;08/02/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Kopi Hitam;Minuman;0;4;4000;16000;harian;LUNAS
+TRX-0198;02/02/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Telur Balado;Makanan;1;5;6000;30000;catering;Kasbon
+TRX-0199;06/08/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Telur Balado;Makanan;1;2;6000;12000;harian;Kasbon
+TRX-0200;29/06/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;1;3000;3000;catering;kasbon
+TRX-0201;28/07/2026;Maman;0;Proyek Ruko Sentosa;;Es Teh;Minuman;0;5;3000;15000;harian;QRIS
+TRX-0202;11/01/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Sayur Asem;Makanan;0;2;5000;10000;catering;LUNAS
+TRX-0203;11/05/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;5;3000;15000;catering;tunai
+TRX-0204;09/08/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Sayur Asem;Makanan;0;4;5000;20000;harian;qris
+TRX-0205;16/06/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Kopi Hitam;Minuman;0;3;4000;12000;catering;qris
+TRX-0206;27/07/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;5;6000;30000;harian;KASBON
+TRX-0207;27/09/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Telur Balado;Makanan;1;4;6000;24000;catering;KASBON
+TRX-0208;14/08/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Telur Balado;Makanan;1;5;6000;30000;catering;LUNAS
+TRX-0209;28/04/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;4;3000;12000;harian;kasbon
+TRX-0210;07/03/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;1;5000;5000;catering;Lunas
+TRX-0211;06/10/2026;Bambang;0;Proyek;Mandor Budi;Es Teh;Minuman;0;4;3000;12000;catering;qris
+TRX-0212;19/09/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;5;5000;25000;harian;QRIS
+TRX-0213;17/03/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Ayam Goreng;Makanan;1;5;12000;60000;catering;KASBON
+TRX-0214;03/06/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;4;5000;20000;catering;Tunai
+TRX-0215;07/06/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;5;6000;30000;catering;kasbon
+TRX-0216;26/04/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Sayur Asem;Makanan;0;5;5000;25000;catering;KASBON
+TRX-0217;08/02/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Sayur Asem;Makanan;0;5;5000;25000;catering;LUNAS
+TRX-0218;10/10/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Nasi Putih;Makanan;1;1;5000;5000;harian;Lunas
+TRX-0219;25/07/2026;Bambang;0;Proyek Perumahan Asri;;Ayam Goreng;Makanan;1;2;12000;24000;harian;tunai
+TRX-0220;02/10/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Sayur Asem;Makanan;0;5;5000;25000;catering;Kasbon
+TRX-0221;21/07/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;3;6000;18000;harian;QRIS
+TRX-0222;04/01/2026;Dodi;0;Proyek Jalan Tol;;Telur Balado;Makanan;1;2;6000;12000;catering;lunas
+TRX-0223;31/03/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;5;6000;30000;harian;QRIS
+TRX-0224;05/06/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;2;5000;10000;harian;QRIS
+TRX-0225;18/04/2026;Siti;0;Proyek Jalan Tol;;Nasi Putih;Makanan;1;1;5000;5000;harian;Lunas
+TRX-0226;06/08/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Sayur Asem;Makanan;0;1;5000;5000;catering;Lunas
+TRX-0227;07/08/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Kopi Hitam;Minuman;0;5;4000;20000;harian;kasbon
+TRX-0228;19/02/2026;Ipul;0;Proyek Jalan Tol;;Es Teh;Minuman;0;2;3000;6000;harian;LUNAS
+TRX-0229;10/09/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;3;12000;36000;catering;KASBON
+TRX-0230;05/09/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;2;3000;6000;harian;Tunai
+TRX-0231;12/07/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;5;12000;60000;catering;qris
+TRX-0232;04/04/2026;Agus;0;Proyek Ruko Sentosa;;Kopi Hitam;Minuman;0;5;4000;20000;harian;Tunai
+TRX-0233;24/08/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Telur Balado;Makanan;1;5;6000;30000;harian;Tunai
+TRX-0234;16/06/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Sayur Asem;Makanan;0;3;5000;15000;catering;Kasbon
+TRX-0235;22/01/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Kopi Hitam;Minuman;0;2;4000;8000;harian;Kasbon
+TRX-0236;10/10/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Telur Balado;Makanan;1;4;6000;24000;harian;kasbon
+TRX-0237;01/08/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Ayam Goreng;Makanan;1;1;12000;12000;catering;Lunas
+TRX-0238;11/10/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Telur Balado;Makanan;1;5;6000;30000;harian;QRIS
+TRX-0239;30/09/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;2;12000;24000;catering;tunai
+TRX-0240;03/07/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Kopi Hitam;Minuman;0;3;4000;12000;harian;qris
+TRX-0241;30/07/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;1;12000;12000;catering;tunai
+TRX-0242;14/05/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;1;12000;12000;catering;Kasbon
+TRX-0243;26/09/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;3;3000;9000;catering;tunai
+TRX-0244;12/07/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;5;3000;15000;catering;kasbon
+TRX-0245;05/02/2026;Maman;0;;Mandor Ujang;Sayur Asem;Makanan;0;1;5000;5000;harian;Lunas
+TRX-0246;11/02/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;2;12000;24000;harian;tunai
+TRX-0247;08/07/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;4;12000;48000;catering;qris
+TRX-0248;02/08/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;1;6000;6000;catering;Kasbon
+TRX-0249;17/08/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Ayam Goreng;Makanan;1;5;12000;60000;catering;qris
+TRX-0250;31/07/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Telur Balado;Makanan;1;2;6000;12000;catering;qris
+TRX-0251;07/10/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;2;3000;6000;harian;KASBON
+TRX-0252;11/02/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Telur Balado;Makanan;1;3;6000;18000;harian;lunas
+TRX-0253;18/09/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;3;3000;9000;harian;Kasbon
+TRX-0254;25/10/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;5;3000;15000;catering;KASBON
+TRX-0255;05/08/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Sayur Asem;Makanan;0;2;5000;10000;catering;Kasbon
+TRX-0256;09/04/2026;Agus;0;;Mandor Ujang;Sayur Asem;Makanan;0;5;5000;25000;harian;kasbon
+TRX-0257;05/02/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Telur Balado;Makanan;1;4;6000;24000;catering;tunai
+TRX-0258;21/09/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;3;12000;36000;harian;LUNAS
+TRX-0259;08/08/2026;Rini;0;Proyek Ruko Sentosa;;Ayam Goreng;Makanan;1;1;12000;12000;catering;kasbon
+TRX-0260;25/08/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Sayur Asem;Makanan;0;4;5000;20000;catering;Lunas
+TRX-0261;17/02/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;3;3000;9000;catering;Tunai
+TRX-0262;24/02/2026;Agus;0;Proyek;Mandor Ujang;Kopi Hitam;Minuman;0;5;4000;20000;catering;QRIS
+TRX-0263;03/05/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;4;6000;24000;catering;Tunai
+TRX-0264;21/03/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Ayam Goreng;Makanan;1;5;12000;60000;catering;qris
+TRX-0265;11/08/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Sayur Asem;Makanan;0;3;5000;15000;catering;Lunas
+TRX-0266;21/03/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;1;12000;12000;harian;lunas
+TRX-0267;31/08/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;4;3000;12000;harian;qris
+TRX-0268;13/01/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;1;12000;12000;catering;QRIS
+TRX-0269;30/05/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;5;12000;60000;catering;tunai
+TRX-0270;21/09/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Kopi Hitam;Minuman;0;1;4000;4000;catering;tunai
+TRX-0271;09/02/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Kopi Hitam;Minuman;0;3;4000;12000;catering;qris
+TRX-0272;13/05/2026;Maman;0;Proyek Ruko Sentosa;;Es Teh;Minuman;0;2;3000;6000;catering;kasbon
+TRX-0273;07/03/2026;Ipul;0;Proyek;Mandor Asep;Sayur Asem;Makanan;0;4;5000;20000;catering;tunai
+TRX-0274;21/10/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Kopi Hitam;Minuman;0;2;4000;8000;catering;KASBON
+TRX-0275;04/01/2026;Joko;0;Proyek Perumahan Asri;;Ayam Goreng;Makanan;1;3;12000;36000;catering;QRIS
+TRX-0276;07/01/2026;Agus;0;Proyek Ruko Sentosa;;Telur Balado;Makanan;1;2;6000;12000;catering;qris
+TRX-0277;16/04/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;4;5000;20000;catering;Tunai
+TRX-0278;13/06/2026;Siti;0;;Mandor Asep;Ayam Goreng;Makanan;1;1;12000;12000;harian;qris
+TRX-0279;03/08/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Telur Balado;Makanan;1;1;6000;6000;catering;Kasbon
+TRX-0280;19/05/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Kopi Hitam;Minuman;0;3;4000;12000;harian;KASBON
+TRX-0281;07/01/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;4;3000;12000;catering;QRIS
+TRX-0282;12/05/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Sayur Asem;Makanan;0;4;5000;20000;harian;kasbon
+TRX-0283;29/08/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Kopi Hitam;Minuman;0;3;4000;12000;catering;Lunas
+TRX-0284;23/01/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;4;3000;12000;catering;QRIS
+TRX-0285;14/03/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;1;12000;12000;catering;kasbon
+TRX-0286;12/03/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Telur Balado;Makanan;1;5;6000;30000;catering;Kasbon
+TRX-0287;15/08/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;1;12000;12000;harian;qris
+TRX-0288;15/07/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;5;6000;30000;harian;KASBON
+TRX-0289;08/01/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Telur Balado;Makanan;1;3;6000;18000;catering;QRIS
+TRX-0290;18/08/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;2;6000;12000;harian;Tunai
+TRX-0291;15/09/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;2;3000;6000;harian;LUNAS
+TRX-0292;30/01/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Sayur Asem;Makanan;0;5;5000;25000;harian;tunai
+TRX-0293;09/02/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;1;5000;5000;harian;lunas
+TRX-0294;29/08/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;1;3000;3000;catering;lunas
+TRX-0295;17/05/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;2;6000;12000;catering;Tunai
+TRX-0296;25/10/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;5;3000;15000;catering;LUNAS
+TRX-0297;19/02/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Kopi Hitam;Minuman;0;3;4000;12000;harian;QRIS
+TRX-0298;02/02/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;2;6000;12000;catering;tunai
+TRX-0299;10/05/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Nasi Putih;Makanan;1;2;5000;10000;harian;QRIS
+TRX-0300;14/02/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;1;5000;5000;harian;QRIS
+TRX-0301;13/10/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Telur Balado;Makanan;1;3;6000;18000;harian;LUNAS
+TRX-0302;28/09/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;2;3000;6000;harian;LUNAS
+TRX-0303;30/08/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;4;12000;48000;catering;Lunas
+TRX-0304;09/10/2026;Ipul;0;Proyek Jalan Tol;;Es Teh;Minuman;0;2;3000;6000;harian;kasbon
+TRX-0305;24/06/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;4;12000;48000;catering;kasbon
+TRX-0306;17/10/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;4;5000;20000;harian;lunas
+TRX-0307;15/07/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;1;5000;5000;catering;kasbon
+TRX-0308;29/08/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;2;6000;12000;harian;Kasbon
+TRX-0309;08/06/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;2;12000;24000;harian;tunai
+TRX-0310;06/03/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Sayur Asem;Makanan;0;3;5000;15000;catering;Tunai
+TRX-0311;21/08/2026;Dodi;0;Proyek Jalan Tol;;Telur Balado;Makanan;1;2;6000;12000;harian;KASBON
+TRX-0312;01/04/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;4;5000;20000;harian;lunas
+TRX-0313;19/09/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Kopi Hitam;Minuman;0;1;4000;4000;catering;LUNAS
+TRX-0314;06/09/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;1;5000;5000;harian;tunai
+TRX-0315;13/10/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;4;5000;20000;catering;LUNAS
+TRX-0316;19/06/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Telur Balado;Makanan;1;5;6000;30000;harian;Kasbon
+TRX-0317;18/01/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Nasi Putih;Makanan;1;5;5000;25000;catering;Kasbon
+TRX-0318;25/03/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Kopi Hitam;Minuman;0;3;4000;12000;catering;tunai
+TRX-0319;13/08/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Kopi Hitam;Minuman;0;5;4000;20000;catering;qris
+TRX-0320;10/01/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;3;3000;9000;harian;kasbon
+TRX-0321;28/03/2026;Nana;0;;Mandor Budi;Sayur Asem;Makanan;0;4;5000;20000;harian;Tunai
+TRX-0322;08/06/2026;Ipul;0;;Mandor Asep;Telur Balado;Makanan;1;2;6000;12000;catering;Lunas
+TRX-0323;11/09/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Sayur Asem;Makanan;0;5;5000;25000;harian;LUNAS
+TRX-0324;08/05/2026;Rini;0;Proyek Ruko Sentosa;;Sayur Asem;Makanan;0;1;5000;5000;harian;LUNAS
+TRX-0325;22/08/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;2;12000;24000;catering;Tunai
+TRX-0326;23/03/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Telur Balado;Makanan;1;5;6000;30000;harian;QRIS
+TRX-0327;16/05/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Sayur Asem;Makanan;0;2;5000;10000;harian;Tunai
+TRX-0328;03/07/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;4;5000;20000;catering;lunas
+TRX-0329;01/09/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;1;12000;12000;harian;Kasbon
+TRX-0330;26/04/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Ayam Goreng;Makanan;1;2;12000;24000;harian;kasbon
+TRX-0331;17/01/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;1;12000;12000;harian;LUNAS
+TRX-0332;20/02/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Kopi Hitam;Minuman;0;1;4000;4000;harian;qris
+TRX-0333;02/01/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;4;3000;12000;catering;Kasbon
+TRX-0334;24/03/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;3;5000;15000;catering;Kasbon
+TRX-0335;03/08/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;1;5000;5000;harian;Kasbon
+TRX-0336;18/08/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;1;3000;3000;harian;qris
+TRX-0337;16/03/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;3;12000;36000;catering;Tunai
+TRX-0338;01/09/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Sayur Asem;Makanan;0;2;5000;10000;harian;tunai
+TRX-0339;14/07/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Telur Balado;Makanan;1;5;6000;30000;catering;LUNAS
+TRX-0340;14/04/2026;Rini;0;Proyek Ruko Sentosa;;Ayam Goreng;Makanan;1;4;12000;48000;catering;Lunas
+TRX-0341;02/03/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;3;3000;9000;catering;QRIS
+TRX-0342;28/04/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Telur Balado;Makanan;1;4;6000;24000;harian;KASBON
+TRX-0343;16/06/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Sayur Asem;Makanan;0;3;5000;15000;catering;LUNAS
+TRX-0344;10/09/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;4;5000;20000;harian;kasbon
+TRX-0345;22/06/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;3;12000;36000;catering;kasbon
+TRX-0346;03/08/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;2;6000;12000;harian;QRIS
+TRX-0347;29/09/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;5;5000;25000;harian;KASBON
+TRX-0348;28/09/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Kopi Hitam;Minuman;0;5;4000;20000;harian;Tunai
+TRX-0349;14/05/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;3;3000;9000;harian;Kasbon
+TRX-0350;25/04/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;1;3000;3000;harian;LUNAS
+TRX-0351;21/02/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;1;5000;5000;catering;QRIS
+TRX-0352;23/08/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Kopi Hitam;Minuman;0;5;4000;20000;catering;Tunai
+TRX-0353;12/05/2026;Dodi;0;;Mandor Asep;Ayam Goreng;Makanan;1;5;12000;60000;harian;Kasbon
+TRX-0354;29/03/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;2;5000;10000;harian;LUNAS
+TRX-0355;14/01/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Ayam Goreng;Makanan;1;2;12000;24000;harian;lunas
+TRX-0356;13/03/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;4;5000;20000;catering;LUNAS
+TRX-0357;12/05/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;1;6000;6000;harian;Lunas
+TRX-0358;20/09/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Kopi Hitam;Minuman;0;1;4000;4000;catering;kasbon
+TRX-0359;23/04/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Kopi Hitam;Minuman;0;2;4000;8000;harian;KASBON
+TRX-0360;23/08/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;3;3000;9000;harian;tunai
+TRX-0361;05/01/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Kopi Hitam;Minuman;0;3;4000;12000;harian;Tunai
+TRX-0362;10/08/2026;Ipul;0;;Mandor Asep;Ayam Goreng;Makanan;1;5;12000;60000;harian;Tunai
+TRX-0363;24/03/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Nasi Putih;Makanan;1;4;5000;20000;catering;lunas
+TRX-0364;12/05/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Sayur Asem;Makanan;0;2;5000;10000;catering;Lunas
+TRX-0365;29/07/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Kopi Hitam;Minuman;0;3;4000;12000;catering;lunas
+TRX-0366;17/04/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Sayur Asem;Makanan;0;2;5000;10000;catering;LUNAS
+TRX-0367;25/10/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;1;5000;5000;harian;lunas
+TRX-0368;03/10/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;1;3000;3000;catering;Kasbon
+TRX-0369;25/03/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;1;12000;12000;catering;Kasbon
+TRX-0370;20/08/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Sayur Asem;Makanan;0;3;5000;15000;catering;LUNAS
+TRX-0371;05/05/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;3;5000;15000;catering;Kasbon
+TRX-0372;10/10/2026;Bambang;0;Proyek Perumahan Asri;;Ayam Goreng;Makanan;1;1;12000;12000;harian;lunas
+TRX-0373;15/01/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;4;5000;20000;catering;Lunas
+TRX-0374;04/10/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;2;3000;6000;catering;Kasbon
+TRX-0375;21/02/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;4;3000;12000;harian;QRIS
+TRX-0376;26/09/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;1;3000;3000;catering;Tunai
+TRX-0377;11/06/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Nasi Putih;Makanan;1;3;5000;15000;harian;tunai
+TRX-0378;28/10/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Sayur Asem;Makanan;0;4;5000;20000;harian;Tunai
+TRX-0379;05/03/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Kopi Hitam;Minuman;0;3;4000;12000;harian;lunas
+TRX-0380;19/04/2026;Joko;0;;Mandor Budi;Kopi Hitam;Minuman;0;5;4000;20000;harian;Lunas
+TRX-0381;10/08/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Sayur Asem;Makanan;0;1;5000;5000;harian;kasbon
+TRX-0382;22/03/2026;Siti;0;Proyek Jalan Tol;;Nasi Putih;Makanan;1;1;5000;5000;harian;LUNAS
+TRX-0383;23/09/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Sayur Asem;Makanan;0;5;5000;25000;harian;tunai
+TRX-0384;30/01/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Sayur Asem;Makanan;0;3;5000;15000;harian;lunas
+TRX-0385;30/05/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;5;5000;25000;catering;KASBON
+TRX-0386;07/03/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Nasi Putih;Makanan;1;2;5000;10000;catering;QRIS
+TRX-0387;26/03/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Nasi Putih;Makanan;1;4;5000;20000;catering;Tunai
+TRX-0388;14/05/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Kopi Hitam;Minuman;0;4;4000;16000;catering;Lunas
+TRX-0389;21/02/2026;Siti;0;Proyek Jalan Tol;;Ayam Goreng;Makanan;1;5;12000;60000;harian;qris
+TRX-0390;05/02/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Telur Balado;Makanan;1;4;6000;24000;catering;Tunai
+TRX-0391;10/10/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Telur Balado;Makanan;1;1;6000;6000;catering;kasbon
+TRX-0392;30/08/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;1;5000;5000;harian;QRIS
+TRX-0393;16/05/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Kopi Hitam;Minuman;0;2;4000;8000;catering;LUNAS
+TRX-0394;15/03/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;4;5000;20000;harian;qris
+TRX-0395;09/03/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;3;5000;15000;catering;Kasbon
+TRX-0396;28/08/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;2;5000;10000;harian;LUNAS
+TRX-0397;09/01/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;5;3000;15000;catering;tunai
+TRX-0398;21/06/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;1;3000;3000;catering;tunai
+TRX-0399;27/08/2026;Siti;0;;Mandor Asep;Sayur Asem;Makanan;0;5;5000;25000;harian;Tunai
+TRX-0400;17/08/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;3;3000;9000;harian;Tunai
+TRX-0401;02/01/2026;Agus;0;Proyek Ruko Sentosa;;Telur Balado;Makanan;1;2;6000;12000;catering;kasbon
+TRX-0402;10/09/2026;Rini;0;Proyek Ruko Sentosa;;Telur Balado;Makanan;1;5;6000;30000;catering;QRIS
+TRX-0403;30/03/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Kopi Hitam;Minuman;0;2;4000;8000;catering;LUNAS
+TRX-0404;28/06/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Ayam Goreng;Makanan;1;4;12000;48000;harian;tunai
+TRX-0405;15/08/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;4;3000;12000;harian;LUNAS
+TRX-0406;13/09/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Sayur Asem;Makanan;0;3;5000;15000;catering;QRIS
+TRX-0407;13/08/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;2;5000;10000;catering;KASBON
+TRX-0408;28/09/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;5;12000;60000;harian;LUNAS
+TRX-0409;27/06/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Sayur Asem;Makanan;0;5;5000;25000;harian;qris
+TRX-0410;23/06/2026;Maman;0;Proyek;Mandor Ujang;Kopi Hitam;Minuman;0;5;4000;20000;catering;Tunai
+TRX-0411;22/02/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;2;5000;10000;catering;Lunas
+TRX-0412;19/08/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;3;12000;36000;harian;Lunas
+TRX-0413;19/07/2026;Nana;0;Proyek Perumahan Asri;;Es Teh;Minuman;0;5;3000;15000;harian;Lunas
+TRX-0414;10/08/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;5;5000;25000;catering;Tunai
+TRX-0415;03/03/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Sayur Asem;Makanan;0;1;5000;5000;harian;tunai
+TRX-0416;07/02/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;1;5000;5000;harian;lunas
+TRX-0417;14/02/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;4;5000;20000;harian;qris
+TRX-0418;29/07/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;4;5000;20000;harian;Kasbon
+TRX-0419;25/02/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Nasi Putih;Makanan;1;1;5000;5000;catering;QRIS
+TRX-0420;01/07/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Sayur Asem;Makanan;0;2;5000;10000;catering;KASBON
+TRX-0421;19/08/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Kopi Hitam;Minuman;0;3;4000;12000;harian;LUNAS
+TRX-0422;23/10/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;2;12000;24000;harian;kasbon
+TRX-0423;09/04/2026;Siti;0;Proyek Jalan Tol;;Ayam Goreng;Makanan;1;4;12000;48000;harian;qris
+TRX-0424;18/08/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;1;12000;12000;catering;Tunai
+TRX-0425;25/03/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;1;12000;12000;harian;Tunai
+TRX-0426;04/09/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Sayur Asem;Makanan;0;2;5000;10000;catering;LUNAS
+TRX-0427;15/01/2026;Maman;0;Proyek Ruko Sentosa;;Ayam Goreng;Makanan;1;5;12000;60000;harian;qris
+TRX-0428;16/07/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;2;6000;12000;harian;Lunas
+TRX-0429;10/04/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Sayur Asem;Makanan;0;3;5000;15000;catering;Lunas
+TRX-0430;12/02/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;2;5000;10000;harian;kasbon
+TRX-0431;27/01/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;3;5000;15000;catering;tunai
+TRX-0432;28/05/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;3;3000;9000;catering;kasbon
+TRX-0433;23/06/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Ayam Goreng;Makanan;1;3;12000;36000;catering;Kasbon
+TRX-0434;12/07/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;2;3000;6000;catering;Lunas
+TRX-0435;21/03/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Telur Balado;Makanan;1;1;6000;6000;harian;Lunas
+TRX-0436;28/07/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;5;6000;30000;catering;kasbon
+TRX-0437;02/07/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Kopi Hitam;Minuman;0;3;4000;12000;catering;Kasbon
+TRX-0438;26/10/2026;Kiki;0;;Mandor Ujang;Sayur Asem;Makanan;0;1;5000;5000;harian;LUNAS
+TRX-0439;07/07/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Sayur Asem;Makanan;0;4;5000;20000;harian;LUNAS
+TRX-0440;25/08/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Kopi Hitam;Minuman;0;4;4000;16000;harian;tunai
+TRX-0441;12/09/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Sayur Asem;Makanan;0;5;5000;25000;catering;Kasbon
+TRX-0442;20/06/2026;Dodi;0;Proyek Jalan Tol;;Ayam Goreng;Makanan;1;4;12000;48000;harian;KASBON
+TRX-0443;11/04/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;2;5000;10000;catering;Lunas
+TRX-0444;01/05/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;3;12000;36000;harian;kasbon
+TRX-0445;05/01/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Nasi Putih;Makanan;1;3;5000;15000;harian;QRIS
+TRX-0446;05/05/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;1;12000;12000;harian;kasbon
+TRX-0447;23/02/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Kopi Hitam;Minuman;0;3;4000;12000;catering;lunas
+TRX-0448;11/02/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Kopi Hitam;Minuman;0;5;4000;20000;harian;Tunai
+TRX-0449;25/08/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;3;6000;18000;catering;Lunas
+TRX-0450;17/01/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Kopi Hitam;Minuman;0;3;4000;12000;harian;QRIS
+TRX-0451;15/08/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;4;5000;20000;harian;KASBON
+TRX-0452;21/09/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Telur Balado;Makanan;1;3;6000;18000;catering;LUNAS
+TRX-0453;27/02/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Nasi Putih;Makanan;1;4;5000;20000;harian;QRIS
+TRX-0454;27/03/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Telur Balado;Makanan;1;3;6000;18000;harian;LUNAS
+TRX-0455;14/07/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;5;12000;60000;catering;kasbon
+TRX-0456;12/02/2026;Dodi;0;Proyek Jalan Tol;;Telur Balado;Makanan;1;1;6000;6000;harian;Lunas
+TRX-0457;11/03/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;3;12000;36000;catering;Tunai
+TRX-0458;10/07/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Kopi Hitam;Minuman;0;5;4000;20000;catering;LUNAS
+TRX-0459;16/10/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Telur Balado;Makanan;1;3;6000;18000;catering;lunas
+TRX-0460;16/02/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;1;5000;5000;harian;Kasbon
+TRX-0461;30/05/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Kopi Hitam;Minuman;0;3;4000;12000;harian;KASBON
+TRX-0462;06/06/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;3;12000;36000;harian;LUNAS
+TRX-0463;11/08/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;2;12000;24000;catering;qris
+TRX-0464;05/01/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;1;3000;3000;catering;QRIS
+TRX-0465;14/08/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;2;3000;6000;harian;qris
+TRX-0466;01/04/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Kopi Hitam;Minuman;0;2;4000;8000;harian;qris
+TRX-0467;07/08/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;4;3000;12000;harian;Lunas
+TRX-0468;30/05/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;1;5000;5000;harian;Kasbon
+TRX-0469;11/05/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;5;6000;30000;harian;Lunas
+TRX-0470;30/05/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;1;3000;3000;harian;KASBON
+TRX-0471;28/07/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Nasi Putih;Makanan;1;4;5000;20000;catering;Tunai
+TRX-0472;01/07/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;2;5000;10000;catering;QRIS
+TRX-0473;16/08/2026;Maman;0;Proyek Ruko Sentosa;;Telur Balado;Makanan;1;2;6000;12000;harian;kasbon
+TRX-0474;14/10/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Sayur Asem;Makanan;0;4;5000;20000;catering;Lunas
+TRX-0475;29/10/2026;Ipul;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;5;12000;60000;harian;Kasbon
+TRX-0476;25/07/2026;Nana;0;Proyek Perumahan Asri;Mandor Budi;Kopi Hitam;Minuman;0;2;4000;8000;harian;Lunas
+TRX-0477;21/09/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;1;3000;3000;catering;KASBON
+TRX-0478;28/09/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Sayur Asem;Makanan;0;2;5000;10000;catering;Tunai
+TRX-0479;11/01/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;1;12000;12000;harian;lunas
+TRX-0480;25/07/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;1;3000;3000;catering;lunas
+TRX-0481;05/04/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;1;3000;3000;harian;KASBON
+TRX-0482;01/09/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;3;12000;36000;harian;Tunai
+TRX-0483;23/10/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Sayur Asem;Makanan;0;2;5000;10000;harian;LUNAS
+TRX-0484;30/03/2026;Siti;0;;Mandor Asep;Telur Balado;Makanan;1;3;6000;18000;harian;tunai
+TRX-0485;29/09/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Nasi Putih;Makanan;1;5;5000;25000;harian;QRIS
+TRX-0486;13/07/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Es Teh;Minuman;0;2;3000;6000;catering;Kasbon
+TRX-0487;12/04/2026;Bambang;0;Proyek Perumahan Asri;Mandor Budi;Telur Balado;Makanan;1;5;6000;30000;catering;Lunas
+TRX-0488;08/08/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;3;3000;9000;harian;tunai
+TRX-0489;28/06/2026;Rini;0;Proyek Ruko Sentosa;Mandor Ujang;Nasi Putih;Makanan;1;4;5000;20000;catering;qris
+TRX-0490;20/09/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Sayur Asem;Makanan;0;3;5000;15000;catering;qris
+TRX-0491;03/02/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;3;3000;9000;catering;qris
+TRX-0492;08/01/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Telur Balado;Makanan;1;2;6000;12000;catering;lunas
+TRX-0493;26/05/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;5;3000;15000;catering;Kasbon
+TRX-0494;25/10/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Nasi Putih;Makanan;1;3;5000;15000;catering;tunai
+TRX-0495;22/05/2026;Agus;0;Proyek Ruko Sentosa;;Nasi Putih;Makanan;1;2;5000;10000;catering;Lunas
+TRX-0496;23/09/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Telur Balado;Makanan;1;4;6000;24000;harian;KASBON
+TRX-0497;16/04/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Ayam Goreng;Makanan;1;4;12000;48000;harian;QRIS
+TRX-0498;17/08/2026;Siti;0;Proyek Jalan Tol;;Sayur Asem;Makanan;0;1;5000;5000;harian;Lunas
+TRX-0499;12/04/2026;Maman;0;Proyek Ruko Sentosa;Mandor Ujang;Sayur Asem;Makanan;0;1;5000;5000;harian;lunas
+TRX-0500;12/10/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;4;3000;12000;harian;Tunai
+TRX-0001;11/03/2026;Joko;0;Proyek Perumahan Asri;Mandor Budi;Es Teh;Minuman;0;4;3000;12000;harian;Tunai
+TRX-0501;31/02/2026;Kiki;0;Proyek Ruko Sentosa;Mandor Ujang;Es Teh;Minuman;0;2;3000;6000;harian;Tunai
+TRX-0502;15/10/2026;Dodi;0;Proyek Jalan Tol;Mandor Asep;Ayam Goreng;Makanan;1;-2;12000;-24000;harian;Kasbon
+TRX-0503;16/10/2026;Siti;0;Proyek Jalan Tol;Mandor Asep;Kopi Hitam;Minuman;0;1;invalid;4000;harian;Lunas
+TRX-0504;17/10/2026;;0;Proyek Perumahan Asri;Mandor Budi;Nasi Putih;Makanan;1;1;5000;5000;catering;QRIS
+TRX-0505;18/10/2026;Agus;0;Proyek Ruko Sentosa;Mandor Ujang;Sayur Asem;Makanan;0;2;5000;99000;harian;Tunai

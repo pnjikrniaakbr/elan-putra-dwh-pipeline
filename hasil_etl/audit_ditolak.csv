@@ -1,0 +1,7 @@
+﻿id_transaksi,tgl_transaksi,nama_pekerja,is_mandor,asal_proyek,nama_mandor,nama_menu,kategori,is_bawa_proyek,qty,harga_satuan,subtotal,jenis_transaksi,status,alasan_ditolak
+TRX-0001,11/03/2026,Joko,0,Proyek Perumahan Asri,Mandor Budi,Es Teh,Minuman,0,4,3000,12000,harian,Tunai,duplikat id_transaksi (kemunculan pertama dipertahankan)
+TRX-0501,31/02/2026,Kiki,0,Proyek Ruko Sentosa,Mandor Ujang,Es Teh,Minuman,0,2,3000,6000,harian,Tunai,tgl_transaksi tidak valid pada kalender
+TRX-0502,15/10/2026,Dodi,0,Proyek Jalan Tol,Mandor Asep,Ayam Goreng,Makanan,1,-2,12000,-24000,harian,Kasbon,qty <= 0; subtotal <= 0
+TRX-0503,16/10/2026,Siti,0,Proyek Jalan Tol,Mandor Asep,Kopi Hitam,Minuman,0,1,invalid,4000,harian,Lunas,harga_satuan bukan angka valid
+TRX-0504,17/10/2026,,0,Proyek Perumahan Asri,Mandor Budi,Nasi Putih,Makanan,1,1,5000,5000,catering,QRIS,nama_pekerja kosong
+TRX-0505,18/10/2026,Agus,0,Proyek Ruko Sentosa,Mandor Ujang,Sayur Asem,Makanan,0,2,5000,99000,harian,Tunai,subtotal != qty * harga_satuan
