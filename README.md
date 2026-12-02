@@ -55,6 +55,13 @@ penjualan_warung_raw.csv ─► EDA (01) ─► ETL + Audit Quarantine (02) ─�
 - **DAX measures (Rupiah):** Total Revenue **Rp 8.744M**, **500** Transactions, Total Kasbon Receivables **Rp 2.765M**.
 - **Interactive filters:** the `asal_proyek` slicer (Page 1) and `nama_mandor` slicer (Page 2) filter all visuals on their respective pages.
 
+## Business Insights & Key Findings
+
+- **Revenue & Payment Composition:** Out of **500 valid transactions** (January–October 2026), total revenue reached **Rp 8.744M**, with **Kasbon (credit)** accounting for **31.62% (Rp 2.765M)**—making it the largest payment method ahead of Lunas (27.23%), Tunai (20.73%), and QRIS (20.41%).
+- **Top Menu & Project Drivers:** **Ayam Goreng** is the highest-grossing menu item (generating over **Rp 3.0M**), while **Proyek Ruko Sentosa** and **Proyek Jalan Tol** drive the majority of project-based catering and meal orders.
+- **Credit Risk Concentration:** Kasbon receivables are heavily concentrated under **Mandor Ujang** (exceeding **Rp 1.1M**) and frequent individual buyers such as **Maman** and **Agus**, providing clear visibility for weekly debt collection.
+- **Data Integrity Protection:** Isolating **6 anomalous records** into `audit_ditolak.csv` prevented duplicate IDs, negative quantities, and invalid dates from distorting financial KPIs in the reporting layer.
+
 ## Star Schema & Data Summary
 
 | Table | Type | Grain | Key Columns | Role |
