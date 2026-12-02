@@ -36,8 +36,8 @@ penjualan_warung_raw.csv ─► EDA (01) ─► ETL + Audit Quarantine (02) ─�
 
 <table width="100%">
   <tr>
-    <td width="50%" align="center"><img src="https://github.com/user-attachments/assets/9f71dc15-2c65-49b3-8849-2d3052f0814d" alt="Overview Penjualan" /></td>
-    <td width="50%" align="center"><img src="https://github.com/user-attachments/assets/d79ff025-d750-4cce-a7eb-edb1455cbd19" alt="Analisis Pelanggan dan Kasbon" /></td>
+    <td width="50%" align="center"><img src="https://github.com/user-attachments/assets/276fa086-148f-4010-b4c4-6f75168151ff" alt="Overview Penjualan" /></td>
+    <td width="50%" align="center"><img src="https://github.com/user-attachments/assets/522afd85-ca92-45ad-8ae0-b16b0899d21c" alt="Analisis Pelanggan dan Kasbon" /></td>
   </tr>
   <tr>
     <td align="center"><b>Page 1 — Sales Overview</b><br/>Key KPIs, monthly revenue trend, revenue by project, by menu item, and payment status breakdown.</td>
