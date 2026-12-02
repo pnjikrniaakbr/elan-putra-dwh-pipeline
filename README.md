@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/user-attachments/assets/e8dff9b1-6ad7-42b1-beb4-83a58de6d812" width="180" alt="Logo" />
+<img src="https://github.com/user-attachments/assets/8a7e8fe5-2a62-4485-b29f-74341e519b3d" width="180" alt="Logo" />
 
 # Warung Nasi Elan Putra — Data Warehouse & BI Pipeline
 
